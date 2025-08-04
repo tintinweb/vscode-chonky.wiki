@@ -20,9 +20,6 @@ Welcome to the comprehensive Chonky documentation! Chonky is a superhuman LLM au
 
 ### **Tool Documentation**
 - [📋 Tool Categories](Tool-Categories.md) - All tools organized by category
-- [🔹 Base Tier Tools](Base-Tier-Tools.md) - Free tools (20+ tools)
-- [🔸 Early Access Tools](Early-Access-Tools.md) - Sponsor features (12+ tools)
-- [⚡ Professional Tools](Professional-Tools.md) - Advanced features (12+ tools)
 
 ### **Advanced Features**
 - [🤖 AI Agent Workflows](AI-Agent-Workflows.md) - Advanced AI capabilities
