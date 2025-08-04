@@ -83,7 +83,7 @@ Agent: What visualization tools are available?
 
 ## ⚡ Unlock More Features
 
-### 🆓 Base Tier (Free)
+### 🔹 Base Tier (Free)
 You already have access to 20+ powerful tools including:
 - Contract structure analysis
 - Access control detection
@@ -91,14 +91,14 @@ You already have access to 20+ powerful tools including:
 - ERC compliance checking
 - Project scoping and metrics
 
-### ⚡ Early Access Tier
+### 🔸 Early Access
 [Become a GitHub Sponsor](https://github.com/sponsors/tintinweb) to unlock:
 - Advanced security analysis (reentrancy, oracle risks)
 - Function tracing and path analysis
 - Differential analysis tools
 - Interactive Solidity REPL
 
-### 👑 Professional Tier
+### ⚡ Professional
 For advanced users and teams:
 - External API integrations (Etherscan, Sourcify)
 - Vulnerability database access
