@@ -76,7 +76,7 @@ Agent: Show me all available tools
 
 ### Find Tools by Category
 ```typescript
-What security analysis tools do you have?
+Agent: What security analysis tools do you have?
 Agent: Show me tools for project scoping
 Agent: What visualization tools are available?
 ```
