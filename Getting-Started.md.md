@@ -147,15 +147,8 @@ Access settings via:
 - [Tool Categories](Tool-Categories.md) - Explore all available tools
 
 ### Join the Community
-- [GitHub Discussions](https://github.com/tintinweb/vscode-chonky/discussions) - Ask questions and share tips
 - [GitHub Issues](https://github.com/tintinweb/vscode-chonky/issues) - Report bugs or request features
 - [GitHub Sponsors](https://github.com/sponsors/tintinweb) - Support development
-
-### Example Projects
-Try Chonky on these sample projects:
-- **OpenZeppelin Contracts**: Standard implementations
-- **Uniswap V3**: Complex DeFi protocols  
-- **Compound Protocol**: Lending/borrowing systems
 
 ---
 
