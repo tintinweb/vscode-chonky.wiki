@@ -5,6 +5,9 @@ Welcome to Chonky! This guide will help you get up and running with AI-powered s
 ## 🔧 Installation
 
 ### Method 1: VS Code Marketplace (Recommended)
+
+[Chonky on the VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=tintinweb.chonky)
+
 1. Open VS Code
 2. Go to Extensions (Ctrl+Shift+X / Cmd+Shift+X)
 3. Search for "Chonky"
