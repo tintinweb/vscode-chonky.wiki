@@ -5,7 +5,7 @@ Common questions about Chonky, answered comprehensively to help you get the most
 ## 🚀 Getting Started
 
 ### Q: What is Chonky and how does it work?
-**A:** Chonky is a VS Code extension that transforms GitHub Copilot into a specialized smart contract security auditing agent. It provides 60+ specialized tools accessible through the `@chonky` chat participant, enabling AI-powered security analysis, code quality checks, and comprehensive project auditing.
+**A:** Chonky is a VS Code extension that transforms GitHub Copilot into a specialized smart contract security auditing agent. It provides 60+ specialized tools accessible through CoPilots Agents and a specialized `@chonky` chat participant, enabling AI-powered security analysis, code quality checks, and comprehensive project auditing.
 
 ### Q: Do I need GitHub Copilot to use Chonky?
 **A:** Yes, Chonky requires an active GitHub Copilot subscription to access the chat participant features. However, the underlying analysis tools are powerful standalone utilities that enhance any security workflow.
@@ -140,7 +140,7 @@ TBD
 
 **Can't find your answer?** We're here to help!
 
-- **💬 Chat**: Ask `@chonky` directly in VS Code
+- **💬 Chat**: Ask CoPilots Agent about Chonky directly in VS Code
 - **🐛 Issues**: [GitHub Issues](https://github.com/tintinweb/vscode-chonky/issues)
 
 
