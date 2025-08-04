@@ -1,6 +1,6 @@
 # 🍣 Chonky Wiki - AI-Powered Smart Contract Security Analysis
 
-Welcome to the comprehensive Chonky documentation! Chonky is a superhuman LLM auditing agent that enhances GitHub Copilot with 60+ specialized security analysis tools for smart contract auditing.
+Chonky is a VS Code extension that transforms GitHub Copilot into a specialized smart contract security auditing agent.
 
 <p align="center">
   <img src="https://github.com/tintinweb/vscode-chonky/raw/main/img/superchonky.png" alt="Chonky" width="300"/>
@@ -26,57 +26,11 @@ Welcome to the comprehensive Chonky documentation! Chonky is a superhuman LLM au
 - [📖 Primer System](Primer-System.md) - Security knowledge system
 - [🎮 Interactive Development](Interactive-Development.md) - Solidity REPL and testing
 
-### **Technical Reference**
-- [🔧 API Reference](API-Reference.md) - Technical specifications
-- [🔌 Integration Guide](Integration-Guide.md) - VS Code integration
-- [🛠️ Troubleshooting](Troubleshooting.md) - Common issues and solutions
-
 ### **Community**
-- [🤝 Contributing](Contributing.md) - How to contribute
-- [💝 Sponsorship Tiers](Sponsorship-Tiers.md) - Support development
 - [❓ FAQ](FAQ.md) - Frequently asked questions
 
-## 🌟 What is Chonky?
 
-Chonky is a VS Code extension that transforms GitHub Copilot into a specialized smart contract security auditing agent. It provides:
-
-### **🔒 Comprehensive Security Analysis**
-- **60+ specialized tools** for smart contract security
-- **Automated vulnerability detection** for common patterns
-- **AI-powered differential analysis** to find inconsistencies
-- **Real-time security annotations** in your code
-
-### **🤖 AI Agent Capabilities**
-- **@chonky chat participant** for intelligent assistance
-- **Specialized chat modes** for auditing and scoping workflows
-- **Context-aware tool selection** based on code patterns
-- **Security primer integration** for expert knowledge
-
-### **🎯 Professional Features**
-- **Multi-language support** (Solidity, Go, Rust)
-- **External service integration** (Etherscan, Sourcify)
-- **Vulnerability database access** for research
-- **Interactive Solidity REPL** for testing
-
-## 🚀 Quick Start
-
-1. **Install Chonky** from VS Code Extensions Marketplace
-2. **Open a smart contract project** in VS Code
-3. **Start chatting** with `@chonky` in any chat window
-4. **Run your first analysis**: Ask "@chonky scope this project"
-
-```typescript
-// Example: Quick security analysis
-@chonky Analyze this contract for security issues
-
-// Example: Comprehensive project scoping  
-@chonky Generate a comprehensive scoping report for this Solidity project
-
-// Example: Specific vulnerability check
-@chonky Check for reentrancy vulnerabilities in this function
-```
-
-## 📊 Feature Tiers
+## 📊 Feature Modes
 
 | Tier | Tools | Features | Access |
 |------|-------|----------|---------|
