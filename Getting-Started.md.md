@@ -54,13 +54,13 @@ Open Copilot Chat → Switch to `Agent` Mode → Ask Questions:
 
 ```typescript
 // Show available tools
-show available tools
+Agent: Show available tools
 
 // Scope a project
-scope this project
+Agent: Scope this project
 
 // Basic Vulnerability Analysis
-Look for vulnerabilities
+Agent: Look for vulnerabilities
 ```
 
 ## 🎯 Your First Security Analysis
